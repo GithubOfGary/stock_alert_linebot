@@ -1,0 +1,44 @@
+# 設定所有文本文件的行尾字符處理方式
+* text=auto
+
+# Python 文件
+*.py text eol=lf
+
+# 配置文件
+*.cfg text eol=lf
+*.ini text eol=lf
+.env text eol=lf
+
+# 文檔文件
+*.md text eol=lf
+*.txt text eol=lf
+*.rst text eol=lf
+
+# 數據文件
+*.csv text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+
+# 腳本文件
+*.sh text eol=lf
+Makefile text eol=lf
+
+# Windows 特定文件
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二進制文件
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.7z binary
+*.gz binary
+*.tar binary
+*.exe binary
+*.dll binary
+*.so binary
+*.pyc binary

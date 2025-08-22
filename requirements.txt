@@ -1,0 +1,22 @@
+# Core data processing
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Stock data APIs
+yfinance>=0.1.87
+FinMind>=1.2.0
+
+# Plotting and visualization
+matplotlib>=3.5.0
+mplfinance>=0.12.7a0
+
+# Environment management
+python-dotenv>=0.19.0
+
+# Development and testing (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Jupyter notebook support (optional)
+jupyter>=1.0.0
+ipykernel>=6.0.0

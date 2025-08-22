@@ -362,7 +362,7 @@ def parameter_sweep(
 if __name__ == "__main__":
     # 讀取CSV檔案
     data_dir = "data"
-    symbol = "2330.TW"  # 可以改成其他股票代碼
+    symbol = "00982A.TW"  # 可以改成其他股票代碼
     csv_files = [f for f in os.listdir(data_dir) if f.startswith(symbol) and f.endswith('.csv')]
     
     if not csv_files:
